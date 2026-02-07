@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeForge Academy - Where Digital Dreams Become Reality</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@300;400;500;600;700&family=Exo+2:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="matrix-rain" id="matrixRain"></div>
+    
+    <div class="floating-particles" id="floatingParticles"></div>
+    
+    <div class="glow-effects">
+        <div class="glow-orb glow-orb-1"></div>
+        <div class="glow-orb glow-orb-2"></div>
+        <div class="glow-orb glow-orb-3"></div>
+    </div>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-cube"></i>
+                </div>
+                <span class="logo-text">CodeForge Academy</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#careers" class="nav-link">Careers</a></li>
+                <li><a href="#community" class="nav-link">Community</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="matrix-text">FORGE YOUR DESTINY</span>
+                    <span class="innovation-text">CodeForge Academy</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Where digital dreams become reality through cutting-edge technology education. 
+                    Forge your path as the next generation of software architects, data wizards, and innovation pioneers.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('programs')">
+                        <i class="fas fa-code"></i>
+                        Explore Programs
+                    </button>
+                    <button class="btn-secondary" onclick="scrollToSection('resources')">
+                        <i class="fas fa-laptop-code"></i>
+                        Student Resources
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="matrix-cube">
+                    <div class="cube-face front"></div>
+                    <div class="cube-face back"></div>
+                    <div class="cube-face right"></div>
+                    <div class="cube-face left"></div>
+                    <div class="cube-face top"></div>
+                    <div class="cube-face bottom"></div>
+                </div>
+                <div class="floating-elements">
+                    <div class="floating-icon"><i class="fas fa-code"></i></div>
+                    <div class="floating-icon"><i class="fas fa-database"></i></div>
+                    <div class="floating-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="floating-icon"><i class="fas fa-terminal"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Our College</h2>
+                <p class="section-subtitle">Preparing IT students for the digital future through innovative education</p>
+            </div>
+            
+
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="mission-vision">
+                        <div class="mission-card">
+                            <div class="card-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h3>Our Mission</h3>
+                            <p>We are dedicated to providing world-class computing science education that prepares IT students for successful careers in technology. Our mission is to foster innovation, critical thinking, and hands-on experience in programming, software development, and emerging technologies.</p>
+                        </div>
+                        
+                        <div class="vision-card">
+                            <div class="card-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3>Our Vision</h3>
+                            <p>To be the leading institution that shapes the next generation of IT professionals, creating a community where students can explore, innovate, and build the digital solutions that will transform our world.</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <div class="about-visual">
+
+                    <div class="tech-showcase">
+                        <h3>Technologies We Master</h3>
+                        <div class="tech-grid">
+                            <div class="tech-item" data-tech="programming">
+                                <div class="tech-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <span>Programming Languages</span>
+                                <div class="tech-details">
+                                    <p>Python, JavaScript, Java, C++, Go, Rust</p>
+                                </div>
+                            </div>
+                            <div class="tech-item" data-tech="database">
+                                <div class="tech-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <span>Database Systems</span>
+                                <div class="tech-details">
+                                    <p>MySQL, PostgreSQL, MongoDB, Redis</p>
+                                </div>
+                            </div>
+                            <div class="tech-item" data-tech="security">
+                                <div class="tech-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <span>Network Security</span>
+                                <div class="tech-details">
+                                    <p>Cybersecurity, Ethical Hacking, Penetration Testing</p>
+                                </div>
+                            </div>
+                            <div class="tech-item" data-tech="ai">
+                                <div class="tech-icon">
+                                    <i class="fas fa-robot"></i>
+                                </div>
+                                <span>AI & Machine Learning</span>
+                                <div class="tech-details">
+                                    <p>TensorFlow, PyTorch, Computer Vision, NLP</p>
+                                </div>
+                            </div>
+                            <div class="tech-item" data-tech="cloud">
+                                <div class="tech-icon">
+                                    <i class="fas fa-cloud"></i>
+                                </div>
+                                <span>Cloud Computing</span>
+                                <div class="tech-details">
+                                    <p>AWS, Azure, Google Cloud, Docker, Kubernetes</p>
+                                </div>
+                            </div>
+                            <div class="tech-item" data-tech="mobile">
+                                <div class="tech-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <span>Mobile Development</span>
+                                <div class="tech-details">
+                                    <p>React Native, Flutter, iOS, Android</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="values-section">
+                <h3>Our Core Values</h3>
+                <div class="values-grid">
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4>Innovation</h4>
+                        <p>Embracing cutting-edge technologies and creative problem-solving</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h4>Collaboration</h4>
+                        <p>Building strong communities through teamwork and peer learning</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>Excellence</h4>
+                        <p>Maintaining the highest standards in education and research</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Global Impact</h4>
+                        <p>Preparing students to make a difference in the digital world</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="sdg-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">IT Programs & Specializations</h2>
+                <p class="section-subtitle">Comprehensive computing science education for the digital age</p>
+            </div>
+            <div class="sdg-content">
+                <div class="sdg-info">
+                    <div class="sdg-card">
+                        <div class="sdg-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Software Engineering</h3>
+                        <p>Master modern programming languages, software architecture, and development methodologies to build scalable applications.</p>
+                    </div>
+                    <div class="sdg-card">
+                        <div class="sdg-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>Data Science & Analytics</h3>
+                        <p>Learn to extract insights from big data using machine learning, statistical analysis, and visualization techniques.</p>
+                    </div>
+                    <div class="sdg-card">
+                        <div class="sdg-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Cybersecurity</h3>
+                        <p>Protect digital assets and systems through advanced security protocols, ethical hacking, and risk management.</p>
+                    </div>
+                    <div class="sdg-card">
+                        <div class="sdg-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>Cloud Computing & DevOps</h3>
+                        <p>Master cloud platforms, containerization, and automation to build scalable, reliable infrastructure and deployment pipelines.</p>
+                    </div>
+                </div>
+                <div class="sdg-visual">
+                    <div class="sdg-wheel">
+                        <div class="wheel-center">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="wheel-segment" data-sdg="1">
+                            <span>Programming</span>
+                        </div>
+                        <div class="wheel-segment" data-sdg="2">
+                            <span>Web Dev</span>
+                        </div>
+                        <div class="wheel-segment" data-sdg="3">
+                            <span>Mobile</span>
+                        </div>
+                        <div class="wheel-segment" data-sdg="4">
+                            <span>AI/ML</span>
+                        </div>
+                        <div class="wheel-segment" data-sdg="5">
+                            <span>Cloud</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources" class="innovation">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Student Resources</h2>
+                <p class="section-subtitle">Everything you need to succeed in your IT journey</p>
+            </div>
+            <div class="innovation-grid">
+                <div class="innovation-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Coding Labs & Workspaces</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>State-of-the-art computer labs with the latest software and hardware for hands-on programming experience.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">24/7 Access</span>
+                            <span class="feature-tag">Latest Software</span>
+                            <span class="feature-tag">High-Performance PCs</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="innovation-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Digital Library & Resources</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Comprehensive digital library with programming books, research papers, and online learning platforms.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Online Access</span>
+                            <span class="feature-tag">Research Papers</span>
+                            <span class="feature-tag">Video Tutorials</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="innovation-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Study Groups & Mentorship</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Connect with peers and industry professionals through study groups and mentorship programs.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Peer Learning</span>
+                            <span class="feature-tag">Industry Mentors</span>
+                            <span class="feature-tag">Career Guidance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="innovation-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Hackathons & Competitions</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Participate in coding competitions, hackathons, and tech challenges to showcase your skills.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Monthly Events</span>
+                            <span class="feature-tag">Prizes & Recognition</span>
+                            <span class="feature-tag">Industry Judges</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="careers" class="solutions">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Career Paths</h2>
+                <p class="section-subtitle">Explore exciting IT career opportunities</p>
+            </div>
+            <div class="solutions-content">
+                <div class="solutions-tabs">
+                    <button class="tab-btn active" data-tab="development">Development</button>
+                    <button class="tab-btn" data-tab="data">Data & Analytics</button>
+                    <button class="tab-btn" data-tab="security">Security & DevOps</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-panel active" id="development">
+                        <div class="solution-grid">
+                            <div class="solution-item">
+                                <i class="fas fa-code"></i>
+                                <h4>Software Developer</h4>
+                                <p>Build applications using modern programming languages and frameworks</p>
+                            </div>
+                            <div class="solution-item">
+                                <i class="fas fa-globe"></i>
+                                <h4>Web Developer</h4>
+                                <p>Create responsive websites and web applications for businesses</p>
+                            </div>
+                            <div class="solution-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <h4>Mobile App Developer</h4>
+                                <p>Develop iOS and Android applications for smartphones and tablets</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="data">
+                        <div class="solution-grid">
+                            <div class="solution-item">
+                                <i class="fas fa-chart-line"></i>
+                                <h4>Data Scientist</h4>
+                                <p>Analyze complex data to extract valuable business insights</p>
+                            </div>
+                            <div class="solution-item">
+                                <i class="fas fa-database"></i>
+                                <h4>Database Administrator</h4>
+                                <p>Manage and optimize database systems for organizations</p>
+                            </div>
+                            <div class="solution-item">
+                                <i class="fas fa-brain"></i>
+                                <h4>AI/ML Engineer</h4>
+                                <p>Develop artificial intelligence and machine learning solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="security">
+                        <div class="solution-grid">
+                            <div class="solution-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <h4>Cybersecurity Analyst</h4>
+                                <p>Protect systems and networks from cyber threats and attacks</p>
+                            </div>
+                            <div class="solution-item">
+                                <i class="fas fa-cogs"></i>
+                                <h4>DevOps Engineer</h4>
+                                <p>Streamline development and deployment processes</p>
+                            </div>
+                            <div class="solution-item">
+                                <i class="fas fa-cloud"></i>
+                                <h4>Cloud Architect</h4>
+                                <p>Design and manage cloud infrastructure solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="community" class="impact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Student Community</h2>
+                <p class="section-subtitle">Join our vibrant IT student community</p>
+            </div>
+            <div class="impact-content">
+                <div class="impact-stats">
+                    <div class="impact-stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>2000+</h3>
+                            <p>Active Students</p>
+                        </div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>500+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>50+</h3>
+                            <p>Hackathons Won</p>
+                        </div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>95%</h3>
+                            <p>Job Placement Rate</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="impact-visual">
+                    <div class="impact-map">
+                        <div class="map-point" style="top: 20%; left: 30%;">
+                            <div class="point-pulse"></div>
+                            <span>Programming Club</span>
+                        </div>
+                        <div class="map-point" style="top: 40%; left: 50%;">
+                            <div class="point-pulse"></div>
+                            <span>AI Research</span>
+                        </div>
+                        <div class="map-point" style="top: 60%; left: 70%;">
+                            <div class="point-pulse"></div>
+                            <span>Cybersecurity</span>
+                        </div>
+                        <div class="map-point" style="top: 80%; left: 20%;">
+                            <div class="point-pulse"></div>
+                            <span>Web Dev Team</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to start your IT journey with us?</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>admissions@computingscience.edu</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-CODE</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Tech Campus, Innovation District</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Program of Interest" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tell us about your IT interests and goals" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <span class="logo-text">CodeForge Academy</span>
+                    </div>
+                    <p>Empowering the next generation of IT professionals through innovative education and hands-on experience.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#careers">Development</a></li>
+                        <li><a href="#careers">Data Science</a></li>
+                        <li><a href="#careers">Cybersecurity</a></li>
+                        <li><a href="#community">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="#contact">Get In Touch</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 College of Computing Science. All rights reserved. | Empowering IT Students for the Digital Future</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
